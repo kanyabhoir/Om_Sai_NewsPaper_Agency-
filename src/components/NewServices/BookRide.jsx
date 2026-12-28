@@ -25,7 +25,7 @@ const BookRide = () => {
 
       <section className="call-to-action">
         <h2>Ready to book your ride?</h2>
-        <button onClick={() => (window.location.href = "tel:+7262889526")}>
+        <button onClick={() => (window.location.href = "tel:+7028021788")}>
           Contact Us
         </button>
         <div className="car-background"></div>

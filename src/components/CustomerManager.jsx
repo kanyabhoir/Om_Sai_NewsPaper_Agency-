@@ -698,7 +698,7 @@ const CustomerManager = ({ isOpen, onClose }) => {
                 </tbody>
               </table>
               <p className="customer-proof-note">
-                Payment record · Phone 7262889526
+                Payment record · Phone 7028021788
               </p>
             </div>
             <div className="customer-proof-actions">
