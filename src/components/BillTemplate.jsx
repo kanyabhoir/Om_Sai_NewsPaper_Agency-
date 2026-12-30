@@ -77,7 +77,7 @@ const BillTemplate = () => {
     name: "",
     month: "",
     date: "", // Store as yyyy-mm-dd string for HTML5 date input
-    googlePay: "7028021788",
+    googlePay: "7028021788.",
     phonePay: "",
     balance: 0,
   });
@@ -383,7 +383,7 @@ const BillTemplate = () => {
                     background: "#fff",
                   }}
                 >
-                  7028021788
+                  7028021788.
                 </span>
               </div>
             </div>

@@ -390,7 +390,7 @@ const GenerateImage = ({
                         width: "100%",
                       }}
                     >
-                        <br/> 7028021788
+                        <br/> 7028021788.
                     </p>
                   </div>
 
