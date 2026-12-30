@@ -13,7 +13,7 @@ const Footer = () => {
           </div>
           <div className="footer-section">
             <h4>Contact</h4>
-            <p>Phone: 7028021788</p>
+            <p>Phone: 7028021788.</p>
             <p>Payment: Google Pay</p>
           </div>
           <div className="footer-section">
